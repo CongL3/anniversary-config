@@ -1,8 +1,8 @@
 {
   "adsEnabled": true,
   "interstitialEnabled": true,
-  "minimumFirstTurns": 8,
-  "minimumFirstActiveSeconds": 90,
+  "minimumFirstTurns": 5,
+  "minimumFirstActiveSeconds": 45,
   "minimumTurnsBetweenAds": 8,
   "minimumSecondsBetweenAds": 90,
   "maximumInterstitialsPerSession": 2,
@@ -10,5 +10,7 @@
   "regularTurnEnabled": true,
   "electionEnabled": true,
   "pmqsEnabled": true,
-  "runEndEnabled": true
+  "runEndEnabled": true,
+  "appOpenEnabled": true,
+  "appOpenUnitID": "ca-app-pub-6759527576495554/8746487467"
 }
