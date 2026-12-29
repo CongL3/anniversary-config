@@ -47,9 +47,11 @@
   },
   "togetherRollout": {
     "ios": {
-      "enabled": false,
-      "countries": [],
-      "minBuild": 0
+      "enabled": true,
+      "countries": [
+        "GB"
+      ],
+      "minBuild": 9001
     },
     "android": {
       "enabled": false,
