@@ -21,4 +21,15 @@ Edit `crossPromotions` in `remote-config.json` to control the Settings-only “M
 - Set `crossPromotions` to `[]` to hide the whole section.
 
 Keep Apple IDs and campaign tokens unique. Use only public App Store products and HTTPS icon URLs.
-Existing Anniversary Tracker installations refresh this file at most every four hours.
+Installations up to 3.33 refresh this file at most every four hours, later ones every 15 minutes while in use.
+
+## Together switch
+
+`togetherRollout` decides who sees Together (pairing and the daily question), separately for `ios` and `android`:
+
+- `enabled`: `false` switches it off for everyone. A phone notices the next time the app is opened, within about 25 minutes.
+- `countries`: two-letter codes such as `["NZ"]`, or `["*"]` for everywhere. iPhone uses the phone's region setting, Android the SIM card's country. A partner who opened an invite, or a phone that is already paired, gets in from any country.
+- `minBuild`: the oldest build number allowed, to keep a faulty version off.
+
+A missing or misspelled value means off. `featureFlags.pairingEnabled` only affects debug builds.
+To stop all pairing traffic at once, set `ACCOUNTS_PAIRING_ENABLED=false` on the accounts server.

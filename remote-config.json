@@ -44,5 +44,17 @@
   "featureFlags": {
     "feedbackEnabled": true,
     "pairingEnabled": true
+  },
+  "togetherRollout": {
+    "ios": {
+      "enabled": false,
+      "countries": [],
+      "minBuild": 0
+    },
+    "android": {
+      "enabled": false,
+      "countries": [],
+      "minBuild": 0
+    }
   }
 }
