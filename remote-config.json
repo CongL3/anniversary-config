@@ -54,9 +54,11 @@
       "minBuild": 9001
     },
     "android": {
-      "enabled": false,
-      "countries": [],
-      "minBuild": 0
+      "enabled": true,
+      "countries": [
+        "JP"
+      ],
+      "minBuild": 9001
     }
   }
 }
