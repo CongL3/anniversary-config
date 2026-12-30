@@ -56,7 +56,7 @@
     "android": {
       "enabled": true,
       "countries": [
-        "GB"
+        "NZ"
       ],
       "minBuild": 9001
     }
