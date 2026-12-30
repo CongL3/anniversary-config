@@ -47,18 +47,14 @@
   },
   "togetherRollout": {
     "ios": {
-      "enabled": true,
-      "countries": [
-        "GB"
-      ],
-      "minBuild": 9001
+      "enabled": false,
+      "countries": [],
+      "minBuild": 0
     },
     "android": {
-      "enabled": true,
-      "countries": [
-        "NZ"
-      ],
-      "minBuild": 9001
+      "enabled": false,
+      "countries": [],
+      "minBuild": 0
     }
   }
 }
